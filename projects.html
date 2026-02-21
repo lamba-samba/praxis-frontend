@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+
+    <title>Projects | Praxis Structures</title>
+    <meta
+      name="description"
+      content="Explore our portfolio of structural steel detailing, miscellaneous steel, and ornamental projects."
+    />
+
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./projects.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-elevates>
+      <div class="header-inner">
+        <a class="brand" href="./index.html" aria-label="Praxis Structures home">
+          <span class="brand-name">Praxis Structures</span>
+          <span class="brand-meta">Steel Detailing • BIM</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a class="nav-link" href="./index.html">home</a>
+          <a class="nav-link" href="./index.html#services">services</a>
+          <a class="nav-link" href="./projects.html">projects</a>
+          <a class="nav-link" href="#contact">contact</a>
+        </nav>
+
+        <div class="header-right">
+          <div class="header-contact-info">
+            <a href="tel:+19736790936">+1 (973) 679-0936</a>
+            <a href="mailto:info@esd-s.com">info@esd-s.com</a>
+          </div>
+          <a class="header-cta-btn" href="#contact">
+            Schedule a Call
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 13L13 1"/><path d="M4 1h9v9"/></svg>
+          </a>
+        </div>
+
+        <button
+          class="menu-button"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          data-menu-button
+        >
+          <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu" hidden data-menu>
+        <div class="container mobile-menu-inner">
+          <a class="mobile-link" href="./index.html">Home</a>
+          <a class="mobile-link" href="./index.html#services">Services</a>
+          <a class="mobile-link" href="./projects.html">Projects</a>
+          <a class="mobile-link" href="#contact">Contact</a>
+          <div class="mobile-menu-actions">
+            <a class="header-cta-btn" href="#contact">Schedule a Call</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- PROJECTS HERO -->
+      <section class="projects-hero">
+        <div class="container">
+          <h1 class="projects-hero-title">PORTFOLIO</h1>
+          <p class="projects-hero-subtitle">Structural steel detailing, miscellaneous steel, and ornamental projects delivered with precision and engineering-grade QA.</p>
+        </div>
+        <div class="projects-hero-images">
+          <div class="projects-hero-img-slot">
+            <img src="./struct.png" alt="Structural steel project" loading="lazy" />
+          </div>
+          <div class="projects-hero-img-slot">
+            <img src="./misc.png" alt="Miscellaneous steel project" loading="lazy" />
+          </div>
+          <div class="projects-hero-img-slot">
+            <img src="./ornament.png" alt="Ornamental steel project" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <!-- FILTERS -->
+      <section class="projects-filters">
+        <div class="container">
+          <h2 class="projects-section-heading">Explore Our Work</h2>
+          <div class="projects-filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="projects-filter-btn active" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button class="projects-filter-btn" role="tab" aria-selected="false" data-filter="structural">Structural Steel</button>
+            <button class="projects-filter-btn" role="tab" aria-selected="false" data-filter="misc">Miscellaneous Steel</button>
+            <button class="projects-filter-btn" role="tab" aria-selected="false" data-filter="ornamental">Ornamental Steel</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS GRID -->
+      <section class="projects-grid-section">
+        <div class="container">
+          <div class="projects-grid" role="list">
+
+            <!-- Row 1 — 4 cards -->
+            <a href="./project-01.html" class="project-card-link">
+            <article class="project-card" data-category="structural" role="listitem">
+              <div class="project-card-thumb">
+                <img src="./struct.png" alt="Project placeholder" loading="lazy" />
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-id">#001</span>
+                <h3 class="project-card-title">Structural Steel Detailing for Healthcare Facility</h3>
+                <div class="project-card-meta">
+                  <span class="project-card-tag">structural steel</span>
+                  <span class="project-card-date">12/01/2025</span>
+                </div>
+              </div>
+            </article>
+            </a>
+
+            <a href="./project-02.html" class="project-card-link">
+            <article class="project-card" data-category="misc" role="listitem">
+              <div class="project-card-thumb">
+                <img src="./misc.png" alt="Project placeholder" loading="lazy" />
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-id">#002</span>
+                <h3 class="project-card-title">Stair Fabrication Drawings for Conference Center</h3>
+                <div class="project-card-meta">
+                  <span class="project-card-tag">miscellaneous steel</span>
+                  <span class="project-card-date">11/15/2025</span>
+                </div>
+              </div>
+            </article>
+            </a>
+
+            <a href="./project-03.html" class="project-card-link">
+            <article class="project-card" data-category="ornamental" role="listitem">
+              <div class="project-card-thumb">
+                <img src="./ornament.png" alt="Project placeholder" loading="lazy" />
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-id">#003</span>
+                <h3 class="project-card-title">Ornamental Railing System for Commercial Tower</h3>
+                <div class="project-card-meta">
+                  <span class="project-card-tag">ornamental steel</span>
+                  <span class="project-card-date">10/28/2025</span>
+                </div>
+              </div>
+            </article>
+            </a>
+
+            <a href="./project-04.html" class="project-card-link">
+            <article class="project-card" data-category="structural" role="listitem">
+              <div class="project-card-thumb">
+                <img src="./struct.png" alt="Project placeholder" loading="lazy" />
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-id">#004</span>
+                <h3 class="project-card-title">Industrial Steel Structure Construction Detailing</h3>
+                <div class="project-card-meta">
+                  <span class="project-card-tag">structural steel</span>
+                  <span class="project-card-date">09/30/2025</span>
+                </div>
+              </div>
+            </article>
+            </a>
+
+            <!-- Row 2 — 4 cards -->
+            <a href="./project-05.html" class="project-card-link">
+            <article class="project-card" data-category="misc" role="listitem">
+              <div class="project-card-thumb">
+                <img src="./misc.png" alt="Project placeholder" loading="lazy" />
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-id">#005</span>
+                <h3 class="project-card-title">Platform and Ladder Detailing for Energy Facility</h3>
+                <div class="project-card-meta">
+                  <span class="project-card-tag">miscellaneous steel</span>
+                  <span class="project-card-date">09/12/2025</span>
+                </div>
+              </div>
+            </article>
+            </a>
+
+            <a href="./project-06.html" class="project-card-link">
+            <article class="project-card" data-category="structural" role="listitem">
+              <div class="project-card-thumb">
+                <img src="./struct.png" alt="Project placeholder" loading="lazy" />
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-id">#006</span>
+                <h3 class="project-card-title">Steel Detailing for Multi-Story Parking Structure</h3>
+                <div class="project-card-meta">
+                  <span class="project-card-tag">structural steel</span>
+                  <span class="project-card-date">08/25/2025</span>
+                </div>
+              </div>
+            </article>
+            </a>
+
+            <a href="./project-07.html" class="project-card-link">
+            <article class="project-card" data-category="ornamental" role="listitem">
+              <div class="project-card-thumb">
+                <img src="./ornament.png" alt="Project placeholder" loading="lazy" />
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-id">#007</span>
+                <h3 class="project-card-title">Custom Glass Railing and Canopy Detailing</h3>
+                <div class="project-card-meta">
+                  <span class="project-card-tag">ornamental steel</span>
+                  <span class="project-card-date">08/03/2025</span>
+                </div>
+              </div>
+            </article>
+            </a>
+
+            <a href="./project-08.html" class="project-card-link">
+            <article class="project-card" data-category="structural" role="listitem">
+              <div class="project-card-thumb">
+                <img src="./struct.png" alt="Project placeholder" loading="lazy" />
+              </div>
+              <div class="project-card-body">
+                <span class="project-card-id">#008</span>
+                <h3 class="project-card-title">Bridge Steel Detailing for Highway Expansion</h3>
+                <div class="project-card-meta">
+                  <span class="project-card-tag">structural steel</span>
+                  <span class="project-card-date">07/18/2025</span>
+                </div>
+              </div>
+            </article>
+            </a>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT / QUOTE -->
+      <section class="quote-section" id="contact" aria-labelledby="quoteTitle">
+        <video class="quote-video" autoplay muted loop playsinline aria-hidden="true">
+          <source src="./5349086-hd_1920_1080_30fps.mp4" type="video/mp4" />
+        </video>
+        <div class="quote-video-overlay" aria-hidden="true"></div>
+        <div class="container quote-grid">
+          <div class="quote-info">
+            <h2 class="quote-title" id="quoteTitle">Get Your Free Quote Today</h2>
+            <p class="quote-desc">
+              Have a project in mind? Reach out to us today, and let's get started on delivering precise steel detailing tailored to your needs. We're here to assist you.
+            </p>
+            <div class="quote-contact-details">
+              <a href="mailto:info@esd-s.com">info@esd-s.com</a>
+              <span class="quote-contact-sep"></span>
+              <a href="tel:+19736790936">+19736790936</a>
+            </div>
+          </div>
+
+          <div class="quote-form-wrapper">
+            <form class="quote-form" aria-label="Request a free quote">
+              <input class="quote-input" type="text" name="name" placeholder="Name" autocomplete="name" required />
+              <input class="quote-input" type="email" name="email" placeholder="Email" autocomplete="email" required />
+              <textarea class="quote-textarea" name="message" placeholder="Describe your needs.." rows="3"></textarea>
+              <div class="quote-file-upload">
+                <input type="file" name="attachment" id="quoteFile" />
+              </div>
+              <label class="quote-privacy">
+                <input type="checkbox" name="privacy" required />
+                <span>By submitting, I agree to the Privacy Policy</span>
+              </label>
+              <div class="quote-buttons">
+                <button class="quote-btn-send" type="submit">Send</button>
+                <a class="quote-btn-whatsapp" href="https://wa.me/19736790936" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="container quote-social-bar">
+          <a href="#" class="quote-social-link" aria-label="LinkedIn">linkedin</a>
+          <a href="#" class="quote-social-link" aria-label="Instagram">instagram</a>
+          <a href="#" class="quote-social-link" aria-label="Facebook">facebook</a>
+          <a href="mailto:info@esd-s.com" class="quote-social-link" aria-label="Email">email</a>
+          <a href="#" class="quote-social-link" aria-label="Location">location</a>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer">
+      <div id="site-footer-bar">
+        <div id="site-footer-left">
+          <strong id="site-footer-name">Praxis Structures</strong>
+          <small id="site-footer-tag">STEEL DETAILING • BIM</small>
+        </div>
+        <nav id="site-footer-nav">
+          <a href="#">privacy policy</a>
+          <a href="#">terms of service</a>
+          <a href="#">sitemap</a>
+        </nav>
+        <div id="site-footer-right">
+          <span id="site-footer-phone"><a href="tel:+19736790936">+1 (973) 679-0936</a></span>
+          <span id="site-footer-email"><a href="mailto:info@esd-s.com">info@esd-s.com</a></span>
+          <span id="site-footer-copy">© 2026</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Filter logic
+      document.addEventListener("DOMContentLoaded", () => {
+        const filterBtns = document.querySelectorAll(".projects-filter-btn");
+        const cards = document.querySelectorAll(".project-card");
+
+        filterBtns.forEach(btn => {
+          btn.addEventListener("click", () => {
+            filterBtns.forEach(b => {
+              b.classList.remove("active");
+              b.setAttribute("aria-selected", "false");
+            });
+            btn.classList.add("active");
+            btn.setAttribute("aria-selected", "true");
+
+            const filter = btn.getAttribute("data-filter");
+            cards.forEach(card => {
+              if (filter === "all" || card.getAttribute("data-category") === filter) {
+                card.style.display = "";
+              } else {
+                card.style.display = "none";
+              }
+            });
+          });
+        });
+
+        // Mobile menu toggle
+        const menuBtn = document.querySelector("[data-menu-button]");
+        const mobileMenu = document.querySelector("[data-menu]");
+        if (menuBtn && mobileMenu) {
+          menuBtn.addEventListener("click", () => {
+            const open = menuBtn.getAttribute("aria-expanded") === "true";
+            menuBtn.setAttribute("aria-expanded", String(!open));
+            mobileMenu.hidden = open;
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

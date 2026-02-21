@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+
+    <title>Praxis Structures | Steel Detailing & BIM Services</title>
+    <meta
+      name="description"
+      content="Praxis Structures delivers structural steel detailing and BIM (LOD 300–400) built for fabrication accuracy, schedule certainty, and engineering-grade QA."
+    />
+
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-elevates>
+      <div class="header-inner">
+        <a class="brand" href="./index.html" aria-label="Praxis Structures home">
+          <span class="brand-name">Praxis Structures</span>
+          <span class="brand-meta">Steel Detailing • BIM</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a class="nav-link" href="./index.html">home</a>
+          <a class="nav-link" href="./index.html#services">services</a>
+          <a class="nav-link" href="./projects.html">projects</a>
+          <a class="nav-link" href="#contact">contact</a>
+        </nav>
+
+        <div class="header-right">
+          <div class="header-contact-info">
+            <a href="tel:+19736790936">+1 (973) 679-0936</a>
+            <a href="mailto:info@esd-s.com">info@esd-s.com</a>
+          </div>
+          <a class="header-cta-btn" href="#contact">
+            Schedule a Call
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 13L13 1"/><path d="M4 1h9v9"/></svg>
+          </a>
+        </div>
+
+        <button
+          class="menu-button"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          data-menu-button
+        >
+          <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu" hidden data-menu>
+        <div class="container mobile-menu-inner">
+          <a class="mobile-link" href="./index.html">Home</a>
+          <a class="mobile-link" href="./index.html#services">Services</a>
+          <a class="mobile-link" href="./projects.html">Projects</a>
+          <a class="mobile-link" href="#contact">Contact</a>
+          <div class="mobile-menu-actions">
+            <a class="header-cta-btn" href="#contact">Schedule a Call</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <div id="top" aria-hidden="true"></div>
+
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">AI-Assisted Steel Detailing</p>
+            <h1 class="hero-title" id="heroTitle">
+              Steel<br>Detailing<br>
+              <span class="hero-title-accent">Perfected.</span>
+            </h1>
+            <p class="hero-subtitle">
+              We deliver fabrication-ready steel models 40-50% faster than traditional detailing; with fewer errors, fewer RFIs, and predictable project timelines.
+            </p>
+
+            <div class="hero-actions" role="group" aria-label="Primary actions">
+              <a class="button" href="#contact">Request a Quote</a>
+              <a class="button button-quiet" href="#services">View Capabilities</a>
+            </div>
+          </div>
+          <div class="hero-model">
+            <canvas id="hero-bim-canvas" aria-hidden="true"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="section section-stack" id="services" aria-labelledby="servicesTitle">
+        <div class="container">
+          <header class="section-header">
+            <h2 class="section-title" id="servicesTitle">Expertise</h2>
+            <p class="section-subtitle">
+              Delivering fabrication-ready services tailored to local codes and specific shop workflows.
+            </p>
+          </header>
+
+          <div class="expertise-cards" role="list">
+            <!-- Card 1: Structural — text left, image right -->
+            <article class="expertise-card" role="listitem">
+              <div class="expertise-card-content">
+                <span class="expertise-card-num">01 / Structural</span>
+                <h3 class="expertise-card-title">Structural Detailing</h3>
+                <p class="expertise-card-desc">At Praxis Structures, we deliver expert structural steel detailing and BIM solutions for seamless project execution. Using advanced tools like Tekla and SDS/2, we create precise 3D models, clash-free assemblies, and fabricator-ready outputs including CNC files and BOMs. Our focus on accuracy reduces costs, minimizes RFIs, and ensures on-time delivery across diverse sectors.</p>
+                <ul class="expertise-card-list" aria-label="Structural detailing services">
+                  <li><strong>Commercial</strong><span class="expertise-card-list-desc">High-rises and retail spaces with efficient layouts and sustainable designs.</span></li>
+                  <li><strong>Industrial</strong><span class="expertise-card-list-desc">Robust warehouses and plants with heavy-load supports.</span></li>
+                  <li><strong>Healthcare</strong><span class="expertise-card-list-desc">Precision for hospitals, integrating MEP systems safely.</span></li>
+                  <li><strong>Bridges</strong><span class="expertise-card-list-desc">Girders and trusses compliant with transportation standards.</span></li>
+                </ul>
+                <a href="./projects.html" class="expertise-card-btn">Explore our Structural Projects &rarr;</a>
+              </div>
+              <div class="expertise-card-image">
+                <img src="./struct.png" alt="Structural steel detailing illustration" class="expertise-card-img" />
+              </div>
+            </article>
+
+            <!-- Card 2: Misc — image left, text right (reversed) -->
+            <article class="expertise-card expertise-card--reversed" role="listitem">
+              <div class="expertise-card-content">
+                <span class="expertise-card-num">02 / Misc</span>
+                <h3 class="expertise-card-title">Miscellaneous Steel Detailing</h3>
+                <p class="expertise-card-desc">Total code compliance for stairs, guardrails, and handrails. We verify every tread and riser for field-perfect fits. Praxis Structures provides comprehensive miscellaneous steel detailing, focusing on safety-critical elements with full adherence to building codes like IBC and OSHA. Using advanced BIM tools, we create accurate models for fabrication, including connection details and material specs to prevent field issues.</p>
+                <ul class="expertise-card-list" aria-label="Misc steel services">
+                  <li><strong>Stairs</strong><span class="expertise-card-list-desc">Custom straight, curved, or modular systems with precise dimensions for smooth assembly.</span></li>
+                  <li><strong>Gates</strong><span class="expertise-card-list-desc">Secure entry solutions with robust frames, hinges, and locking mechanisms.</span></li>
+                  <li><strong>Guardrails</strong><span class="expertise-card-list-desc">Protective barriers for edges and platforms, designed for impact resistance.</span></li>
+                  <li><strong>Ladders</strong><span class="expertise-card-list-desc">Fixed or ship ladders with anti-slip features for access in tight spaces.</span></li>
+                </ul>
+                <a href="./projects.html" class="expertise-card-btn">Explore our Miscellaneous Projects &rarr;</a>
+              </div>
+              <div class="expertise-card-image">
+                <img src="./misc.png" alt="Misc steel — stairs, guardrails and handrails" class="expertise-card-img" />
+              </div>
+            </article>
+
+            <!-- Card 3: Ornamental — text left, image right -->
+            <article class="expertise-card" role="listitem">
+              <div class="expertise-card-content">
+                <span class="expertise-card-num">03 / Ornamental</span>
+                <h3 class="expertise-card-title">Ornamental Steel Detailing</h3>
+                <p class="expertise-card-desc">Architectural detail meets field reality. Detailed drawings with all interfacing trades shown in large scale for seamless field appearance. At Praxis Structures, our ornamental steel services blend aesthetics and functionality, delivering intricate BIM models and shop drawings for custom architectural features. We ensure precision in fabrication, incorporating materials like stainless steel and alloys, while coordinating with glazing, cladding, and other trades to achieve flawless on-site integration.</p>
+                <ul class="expertise-card-list" aria-label="Ornamental steel services">
+                  <li><strong>Arch Stairs</strong><span class="expertise-card-list-desc">Elegant spiral or straight designs with custom railings for safe, stylish access.</span></li>
+                  <li><strong>Claddings</strong><span class="expertise-card-list-desc">Decorative panels and facings for modern exteriors, ensuring durability and weather resistance.</span></li>
+                  <li><strong>Glass Systems</strong><span class="expertise-card-list-desc">Integrated supports for frameless glass walls and balustrades, prioritizing clarity and strength.</span></li>
+                  <li><strong>Wire Mesh</strong><span class="expertise-card-list-desc">Versatile screens and partitions for security, ventilation, and artistic elements.</span></li>
+                </ul>
+                <a href="./projects.html" class="expertise-card-btn">Explore our Ornamental Projects &rarr;</a>
+              </div>
+              <div class="expertise-card-image">
+                <img src="./ornament.png" alt="Ornamental steel detailing illustration" class="expertise-card-img" />
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROCESS -->
+      <section class="section section-stack" id="process" aria-labelledby="processTitle">
+        <div class="container">
+          <header class="section-header">
+            <h2 class="section-title" id="processTitle">How we deliver</h2>
+            <p class="section-subtitle">A predictable workflow from scope to fabrication-ready output.</p>
+          </header>
+
+          <!-- Featured software preview -->
+          <div class="process-featured">
+            <div class="process-software-window">
+              <div class="process-software-toolbar">
+                <span class="process-software-dot"></span>
+                <span class="process-software-dot"></span>
+                <span class="process-software-dot"></span>
+                <span class="process-software-toolbar-title">Detailing Copilot — Model View</span>
+              </div>
+              <div class="process-software-screen">
+                <img class="process-software-img" src="./Screenshot%202026-02-17%20175337.png" alt="Detailing Copilot software — 3D model view" loading="lazy" decoding="async" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Process step cards -->
+          <div class="process-grid">
+            <div class="process-step">
+              <div class="process-step-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+              </div>
+              <div class="process-step-num">01</div>
+              <h4 class="process-step-title">Scope & Intake</h4>
+              <p class="process-step-desc">RFP review, drawing audit, scope mapping, deliverable schedule.</p>
+            </div>
+
+            <div class="process-step">
+              <div class="process-step-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+              </div>
+              <div class="process-step-num">02</div>
+              <h4 class="process-step-title">3D Modelling</h4>
+              <p class="process-step-desc">Tekla / SDS/2 model build with clash detection and connection design.</p>
+            </div>
+
+            <div class="process-step">
+              <div class="process-step-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              </div>
+              <div class="process-step-num">03</div>
+              <h4 class="process-step-title">QA & Review</h4>
+              <p class="process-step-desc">Multi-gate quality checks, red-line markup, revision control.</p>
+            </div>
+
+            <div class="process-step">
+              <div class="process-step-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+              </div>
+              <div class="process-step-num">04</div>
+              <h4 class="process-step-title">Fabrication Output</h4>
+              <p class="process-step-desc">Shop drawings, CNC/DSTV files, BOMs — ready for the floor.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PORTFOLIO - FUTURISTIC CAROUSEL -->
+      <section class="section section-stack section-alt" id="portfolio" aria-labelledby="portfolioTitle">
+        <div class="container">
+          <header class="section-header">
+            <h2 class="section-title" id="portfolioTitle">Recent Projects</h2>
+            <p class="section-subtitle">Explore our featured projects.</p>
+          </header>
+
+          <div class="portfolio-carousel-wrapper" data-portfolio-wrapper>
+            <div class="portfolio-carousel" data-portfolio-carousel role="region" aria-label="Project carousel">
+              <div class="portfolio-carousel-track" data-carousel-track>
+                <!-- Project 1 -->
+                <a class="portfolio-card-modern" href="./project-01.html" data-portfolio-card data-project-accent="blue">
+                  <div class="portfolio-card-image">
+                    <img src="./struct.png" alt="Structural Steel Detailing for Healthcare Facility" />
+                  </div>
+                  <div class="portfolio-card-body">
+                    <h3 class="portfolio-card-title">Structural Steel Detailing for Healthcare Facility</h3>
+                    <div class="portfolio-card-info">
+                      <span class="portfolio-card-category">structural steel</span>
+                      <span class="portfolio-card-date">12/01/2025</span>
+                    </div>
+                    <span class="portfolio-view-btn">View Project &rsaquo;</span>
+                  </div>
+                </a>
+
+                <!-- Project 2 -->
+                <a class="portfolio-card-modern" href="./project-02.html" data-portfolio-card data-project-accent="teal">
+                  <div class="portfolio-card-image">
+                    <img src="./misc.png" alt="Stair Fabrication Drawings for Conference Center" />
+                  </div>
+                  <div class="portfolio-card-body">
+                    <h3 class="portfolio-card-title">Stair Fabrication Drawings for Conference Center</h3>
+                    <div class="portfolio-card-info">
+                      <span class="portfolio-card-category">miscellaneous steel</span>
+                      <span class="portfolio-card-date">11/15/2025</span>
+                    </div>
+                    <span class="portfolio-view-btn">View Project &rsaquo;</span>
+                  </div>
+                </a>
+
+                <!-- Project 3 -->
+                <a class="portfolio-card-modern" href="./project-03.html" data-portfolio-card data-project-accent="purple">
+                  <div class="portfolio-card-image">
+                    <img src="./ornament.png" alt="Ornamental Railing System for Commercial Tower" />
+                  </div>
+                  <div class="portfolio-card-body">
+                    <h3 class="portfolio-card-title">Ornamental Railing System for Commercial Tower</h3>
+                    <div class="portfolio-card-info">
+                      <span class="portfolio-card-category">ornamental steel</span>
+                      <span class="portfolio-card-date">10/28/2025</span>
+                    </div>
+                    <span class="portfolio-view-btn">View Project &rsaquo;</span>
+                  </div>
+                </a>
+
+                <!-- Project 4 -->
+                <a class="portfolio-card-modern" href="./project-04.html" data-portfolio-card data-project-accent="blue">
+                  <div class="portfolio-card-image">
+                    <img src="./struct.png" alt="Industrial Steel Structure Construction Detailing" />
+                  </div>
+                  <div class="portfolio-card-body">
+                    <h3 class="portfolio-card-title">Industrial Steel Structure Construction Detailing</h3>
+                    <div class="portfolio-card-info">
+                      <span class="portfolio-card-category">structural steel</span>
+                      <span class="portfolio-card-date">09/30/2025</span>
+                    </div>
+                    <span class="portfolio-view-btn">View Project &rsaquo;</span>
+                  </div>
+                </a>
+
+                <!-- Project 5 -->
+                <a class="portfolio-card-modern" href="./project-05.html" data-portfolio-card data-project-accent="teal">
+                  <div class="portfolio-card-image">
+                    <img src="./misc.png" alt="Platform and Ladder Detailing for Energy Facility" />
+                  </div>
+                  <div class="portfolio-card-body">
+                    <h3 class="portfolio-card-title">Platform and Ladder Detailing for Energy Facility</h3>
+                    <div class="portfolio-card-info">
+                      <span class="portfolio-card-category">miscellaneous steel</span>
+                      <span class="portfolio-card-date">09/12/2025</span>
+                    </div>
+                    <span class="portfolio-view-btn">View Project &rsaquo;</span>
+                  </div>
+                </a>
+
+                <!-- Project 6 -->
+                <a class="portfolio-card-modern" href="./project-06.html" data-portfolio-card data-project-accent="blue">
+                  <div class="portfolio-card-image">
+                    <img src="./struct.png" alt="Steel Detailing for Multi-Story Parking Structure" />
+                  </div>
+                  <div class="portfolio-card-body">
+                    <h3 class="portfolio-card-title">Steel Detailing for Multi-Story Parking Structure</h3>
+                    <div class="portfolio-card-info">
+                      <span class="portfolio-card-category">structural steel</span>
+                      <span class="portfolio-card-date">08/25/2025</span>
+                    </div>
+                    <span class="portfolio-view-btn">View Project &rsaquo;</span>
+                  </div>
+                </a>
+
+                <!-- Project 7 -->
+                <a class="portfolio-card-modern" href="./project-07.html" data-portfolio-card data-project-accent="purple">
+                  <div class="portfolio-card-image">
+                    <img src="./ornament.png" alt="Custom Glass Railing and Canopy Detailing" />
+                  </div>
+                  <div class="portfolio-card-body">
+                    <h3 class="portfolio-card-title">Custom Glass Railing and Canopy Detailing</h3>
+                    <div class="portfolio-card-info">
+                      <span class="portfolio-card-category">ornamental steel</span>
+                      <span class="portfolio-card-date">08/03/2025</span>
+                    </div>
+                    <span class="portfolio-view-btn">View Project &rsaquo;</span>
+                  </div>
+                </a>
+
+                <!-- Project 8 -->
+                <a class="portfolio-card-modern" href="./project-08.html" data-portfolio-card data-project-accent="blue">
+                  <div class="portfolio-card-image">
+                    <img src="./struct.png" alt="Bridge Steel Detailing for Highway Expansion" />
+                  </div>
+                  <div class="portfolio-card-body">
+                    <h3 class="portfolio-card-title">Bridge Steel Detailing for Highway Expansion</h3>
+                    <div class="portfolio-card-info">
+                      <span class="portfolio-card-category">structural steel</span>
+                      <span class="portfolio-card-date">07/18/2025</span>
+                    </div>
+                    <span class="portfolio-view-btn">View Project &rsaquo;</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <!-- Navigation Dots -->
+            <div class="portfolio-nav-dots" data-nav-dots></div>
+            <!-- Navigation Arrows -->
+            <div class="portfolio-nav-arrows">
+              <button class="portfolio-nav-arrow" type="button" aria-label="Previous project" data-nav-prev>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15l-5-5 5-5"/></svg>
+              </button>
+              <button class="portfolio-nav-arrow" type="button" aria-label="Next project" data-nav-next>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l5 5-5 5"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- EXPANDED PROJECT VIEW -->
+        <div class="project-expanded-view" hidden data-expanded-view aria-modal="true" role="dialog">
+          <div class="project-expanded-backdrop" data-expanded-backdrop></div>
+          <div class="project-expanded-container" data-expanded-container>
+            <button class="project-expanded-close" type="button" aria-label="Close expanded view" data-expanded-close>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+
+            <div class="project-expanded-header">
+              <h2 class="project-expanded-title" data-expanded-title>Project Title</h2>
+              <p class="project-expanded-meta" data-expanded-meta>Sector • Location</p>
+            </div>
+
+            <div class="project-expanded-actions">
+              <button class="project-action-btn active" type="button" data-action-tab="3d">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                  <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                </svg>
+                <span>3D Experience</span>
+              </button>
+              <button class="project-action-btn" type="button" data-action-tab="gallery">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                  <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+                <span>Media Gallery</span>
+              </button>
+            </div>
+
+            <div class="project-expanded-content">
+              <!-- 3D Experience Tab -->
+              <div class="project-tab-content active" data-tab-content="3d">
+                <div class="project-3d-viewer">
+                  <div class="project-3d-grid"></div>
+                  <div class="project-3d-placeholder">
+                    <div class="placeholder-icon">
+                      <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                        <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                      </svg>
+                    </div>
+                    <h3 class="placeholder-title">3D Viewer Placeholder</h3>
+                    <p class="placeholder-desc">Three.js integration coming soon</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Media Gallery Tab -->
+              <div class="project-tab-content" data-tab-content="gallery" hidden>
+                <div class="project-media-gallery">
+                  <div class="media-item media-video">
+                    <div class="media-placeholder">
+                      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                      </svg>
+                      <span>Video Placeholder</span>
+                    </div>
+                  </div>
+                  <div class="media-item">
+                    <div class="media-placeholder">
+                      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                        <polyline points="21 15 16 10 5 21"></polyline>
+                      </svg>
+                      <span>Image 1</span>
+                    </div>
+                  </div>
+                  <div class="media-item">
+                    <div class="media-placeholder">
+                      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                        <polyline points="21 15 16 10 5 21"></polyline>
+                      </svg>
+                      <span>Image 2</span>
+                    </div>
+                  </div>
+                  <div class="media-item">
+                    <div class="media-placeholder">
+                      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                        <polyline points="21 15 16 10 5 21"></polyline>
+                      </svg>
+                      <span>Image 3</span>
+                    </div>
+                  </div>
+                  <div class="media-item">
+                    <div class="media-placeholder">
+                      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                        <polyline points="21 15 16 10 5 21"></polyline>
+                      </svg>
+                      <span>Image 4</span>
+                    </div>
+                  </div>
+                  <div class="media-item">
+                    <div class="media-placeholder">
+                      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                        <polyline points="21 15 16 10 5 21"></polyline>
+                      </svg>
+                      <span>Image 5</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUILT FOR RESULTS RIBBON -->
+      <section class="section" id="built-for-results" aria-labelledby="builtForResultsTitle">
+        <div class="container">
+          <header class="section-header">
+            <h2 class="section-title" id="builtForResultsTitle">Built for results you can measure</h2>
+            <p class="section-subtitle">Our fabrication-first methodology eliminates rework loops and slashes coordination overhead — delivering measurable ROI on every project.</p>
+          </header>
+
+          <div class="process-stats">
+            <div class="process-stat">
+              <span class="process-stat-number">40–50%</span>
+              <span class="process-stat-label">Cost Savings</span>
+              <span class="process-stat-desc">Reduced detailing & coordination spend vs. in-house benchmarks.</span>
+            </div>
+            <div class="process-stat">
+              <span class="process-stat-number">60–70%</span>
+              <span class="process-stat-label">Fewer RFIs</span>
+              <span class="process-stat-desc">Clash-free models and fabrication-grade QA cut back-and-forth.</span>
+            </div>
+            <div class="process-stat">
+              <span class="process-stat-number">40%</span>
+              <span class="process-stat-label">Less Rework</span>
+              <span class="process-stat-desc">Shop-constraint-driven detailing catches issues before fabrication.</span>
+            </div>
+            <div class="process-stat">
+              <span class="process-stat-number">99.5%</span>
+              <span class="process-stat-label">Accuracy</span>
+              <span class="process-stat-desc">Multi-gate QA and automated checks on every deliverable.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DIFFERENTIATORS -->
+      <section class="section" id="why" aria-labelledby="whyTitle">
+        <div class="container">
+          <header class="section-header">
+            <h2 class="section-title" id="whyTitle">Why teams choose us</h2>
+            <p class="section-subtitle">Factual differentiators that reduce risk across fabrication and field.</p>
+          </header>
+
+          <!-- Feature cards grid -->
+          <div class="why-grid">
+            <div class="why-card">
+              <div class="why-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h4 class="why-card-title">Fabrication-first philosophy</h4>
+              <p class="why-card-desc">Detailing aligned to shop constraints, not just model geometry.</p>
+            </div>
+
+            <div class="why-card">
+              <div class="why-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              </div>
+              <h4 class="why-card-title">Structured QA checks</h4>
+              <p class="why-card-desc">Documented review cycles aligned to project standards and milestones.</p>
+            </div>
+
+            <div class="why-card">
+              <div class="why-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              </div>
+              <h4 class="why-card-title">Revision accountability</h4>
+              <p class="why-card-desc">Clear logs, baselines, and controlled deltas across every issue.</p>
+            </div>
+
+            <div class="why-card">
+              <div class="why-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              </div>
+              <h4 class="why-card-title">Error reduction focus</h4>
+              <p class="why-card-desc">Fewer RFIs, fewer re-issues, fewer field surprises by design.</p>
+            </div>
+
+            <div class="why-card">
+              <div class="why-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <h4 class="why-card-title">Trusted by shop &amp; engineering</h4>
+              <p class="why-card-desc">Selected when consistency and traceability are non-negotiable.</p>
+            </div>
+          </div>
+
+          <!-- Key facts row -->
+          <div class="why-facts">
+            <div class="fact">
+              <div class="fact-k">Primary outcome</div>
+              <div class="fact-v">Fabrication-ready packages with traceable revisions</div>
+            </div>
+            <div class="fact">
+              <div class="fact-k">Primary risk reduced</div>
+              <div class="fact-v">Uncontrolled changes and drawing inconsistency</div>
+            </div>
+            <div class="fact">
+              <div class="fact-k">Communication style</div>
+              <div class="fact-v">Issue-based, logged, and decision-driven</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT / QUOTE -->
+      <section class="quote-section" id="contact" aria-labelledby="quoteTitle">
+        <video class="quote-video" autoplay muted loop playsinline aria-hidden="true">
+          <source src="./5349086-hd_1920_1080_30fps.mp4" type="video/mp4" />
+        </video>
+        <div class="quote-video-overlay" aria-hidden="true"></div>
+        <div class="container quote-grid">
+          <div class="quote-info">
+            <h2 class="quote-title" id="quoteTitle">Get Your Free Quote Today</h2>
+            <p class="quote-desc">
+              Have a project in mind? Reach out to us today, and let's get started on delivering precise steel detailing tailored to your needs. We're here to assist you.
+            </p>
+            <div class="quote-contact-details">
+              <a href="mailto:info@esd-s.com">info@esd-s.com</a>
+              <span class="quote-contact-sep"></span>
+              <a href="tel:+19736790936">+19736790936</a>
+            </div>
+          </div>
+
+          <div class="quote-form-wrapper">
+            <form class="quote-form" aria-label="Request a free quote">
+              <input class="quote-input" type="text" name="name" placeholder="Name" autocomplete="name" required />
+              <input class="quote-input" type="email" name="email" placeholder="Email" autocomplete="email" required />
+              <textarea class="quote-textarea" name="message" placeholder="Describe your needs.." rows="3"></textarea>
+              <div class="quote-file-upload">
+                <input type="file" name="attachment" id="quoteFile" />
+              </div>
+              <label class="quote-privacy">
+                <input type="checkbox" name="privacy" required />
+                <span>By submitting, I agree to the Privacy Policy</span>
+              </label>
+              <div class="quote-buttons">
+                <button class="quote-btn-send" type="submit">Send</button>
+                <a class="quote-btn-whatsapp" href="https://wa.me/19736790936" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="container quote-social-bar">
+          <a href="#" class="quote-social-link" aria-label="LinkedIn">linkedin</a>
+          <a href="#" class="quote-social-link" aria-label="Instagram">instagram</a>
+          <a href="#" class="quote-social-link" aria-label="Facebook">facebook</a>
+          <a href="mailto:info@esd-s.com" class="quote-social-link" aria-label="Email">email</a>
+          <a href="#" class="quote-social-link" aria-label="Location">location</a>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer">
+      <div id="site-footer-bar">
+        <div id="site-footer-left">
+          <strong id="site-footer-name">Praxis Structures</strong>
+          <small id="site-footer-tag">STEEL DETAILING • BIM</small>
+        </div>
+        <nav id="site-footer-nav">
+          <a href="#">privacy policy</a>
+          <a href="#">terms of service</a>
+          <a href="#">sitemap</a>
+        </nav>
+        <div id="site-footer-right">
+          <span id="site-footer-phone"><a href="tel:+19736790936">+1 (973) 679-0936</a></span>
+          <span id="site-footer-email"><a href="mailto:info@esd-s.com">info@esd-s.com</a></span>
+          <span id="site-footer-copy">© 2026</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
